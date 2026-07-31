@@ -1,5 +1,11 @@
+# Terraform
 .terraform/
 *.tfstate
 *.tfstate.*
-*.pem
 .terraform.lock.hcl
+
+# SSH Keys
+*.pem
+*.pub
+terra-auto-server-key
+terra-auto-server-key.pub
